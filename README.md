@@ -1,5 +1,9 @@
 # VectorCraft Skills
 
+## v0.1.0-dev.48
+
+The skills include Chinese task examples, input checks, recovery steps and review criteria. Verify installation, tool availability and the requested output separately. The CLI and MCP runtime versions are unchanged.
+
 Development release34 adds strict protocol parsing, field-scoped brand checks,13 standalone operation contracts and optional durable execution control. Native candidate checks passed; fixed-install, host dispatch and complete V1 acceptance remain separate. [Architecture](docs/VectorCraft-Brand-Gateway-Export-Architecture.md).
 
 Fixed plugin36/source32 passes13 independent native cold installations,26 real workflow tests and52 injected erroneous-update refusals. All64 installed identities match;51 unchanged skills retain revalidated historical cold evidence. Art bundled upgrades and complete V1 remain open. [Fixed acceptance](docs/VectorCraft-Fixed-Brand-Guard-Architecture.md).

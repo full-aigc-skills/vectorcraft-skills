@@ -4,47 +4,47 @@
   "skills": [
     {
       "name": "vectorcraft-editor",
-      "sha256": "1c11185cf6cc1a08a2d7a2387425f1ea274539ec03f2300baac6c0f5a185710f"
+      "sha256": "7672744ae543a58859748622329127560d928590d442a00a8ff9437a70fb8cb7"
     },
     {
       "name": "vectorcraft-logo-system",
-      "sha256": "25ade16ad9baf65bc0e06d1f252b55dd327982d6a0bef274696c988ba01c69f4"
+      "sha256": "4f527c0cf2b6aa98581e2346f18998f0ae641a6d5585bf5da71db53be9df32b6"
     },
     {
       "name": "vectorcraft-icon-set",
-      "sha256": "64de9cd56b6fdf93ead153bc11535d2294c2c162441a0ab80e6cfb9237a955b4"
+      "sha256": "64a8ba498894e6b5b8ee4317f4a860a1d6bbea20e5180cb0c81fbffdcf2ed2ba"
     },
     {
       "name": "vectorcraft-infographic",
-      "sha256": "26236684da3305f08ca3aab90f7f39bb6af937dced5507a3c85af843753a4f35"
+      "sha256": "1ee08a2f92eac3d82ffd7f105f7853c2d7e1d942109f7d36de4b373da24235ce"
     },
     {
       "name": "vectorcraft-trace-artwork",
-      "sha256": "4364f678fb515724bd9e928816f0b4c47f7f695fc83fd7f12d1237c2e6eb4b0c"
+      "sha256": "d855d21523563493bbb4bf40429f4a35c9ec46479afbea57c7493abbdaa34597"
     },
     {
       "name": "vectorcraft-editable-chart",
-      "sha256": "acf78032fcdfc8f5ea05b07ecf317863c9c74dc774205f8a8fea10b70e9f5c3b"
+      "sha256": "e52f2e5f7a249eb3c8a7eb23135ca162daaf2a321e1986f2b891b0a1c0409fde"
     },
     {
       "name": "vectorcraft-svg-cleanup",
-      "sha256": "fac7b6425163a8e8ca33a385bb8b69a57eb10927b0c7767c769957f45b2a52f9"
+      "sha256": "b357c592261541cab5bcb37cbf19be33eedc18a40251d8d03fec361120d55cb9"
     },
     {
       "name": "vectorcraft-scenario-playbooks",
-      "sha256": "5a375563988d97115b497cd4f39aca74fb35388b87a6a739a0b597eda09d7232"
+      "sha256": "c6347db3f64ae1a507755fec42e58982028b69db4ba3f374705dd44a9b4bd962"
     },
     {
       "name": "vectorcraft-clipped-illustration",
-      "sha256": "1a25eb638e0199c7fbd783e5ffccaaf87165cf827a13bed732665a3eb7467bef"
+      "sha256": "e25df446a02cb97d27f423612885b73081e74af96304ae076ddb070a5e0a6213"
     },
     {
       "name": "vectorcraft-sticker-grid",
-      "sha256": "da288a394074b9a6a60c7fdd3538ace001fd993eda03e77267145fc734312f17"
+      "sha256": "dd9aaa5ded14b76e041f715be380d521b14290e9c24b7c568928bda196059656"
     },
     {
       "name": "vectorcraft-sticker-offset-border",
-      "sha256": "17bf1653c3aada8ce05644114a9ceed14fb9e03de0bf3253d0425f0d050e5050"
+      "sha256": "a18f8bcfe04a60d01a890cc4b2b1d605d042c933a2bc0dc582c54b3edf338a7f"
     }
   ]
 }

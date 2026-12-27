@@ -2,7 +2,7 @@
 
 本场景通过完整命令网关组织全局色板、渐变停靠点、三项外观及定点品牌色修订。当前为源码候选；固定发布和每个命令的完整上下文验收单独记录。
 
-目录为宿主实际加载本技能的 SKILL_DIR；任意 Vector 单技能均自带本示例与所有脚本。安装范围是锁定 macOS arm64 CLI，首次执行自动下载并核对摘要；不读取兄弟技能目录。
+目录为宿主实际加载本技能的 SKILL_DIR；场景技能携带本示例。公开执行脚本在 vectorcraft-harness 中，按其实际加载目录设置 `HARNESS_DIR`。安装范围是锁定 macOS arm64 CLI，首次执行自动下载并核对摘要；不读取兄弟技能目录。
 
 ```bash
 python3 -I -B "$HARNESS_DIR/scripts/commands.py" describe paint.setFill

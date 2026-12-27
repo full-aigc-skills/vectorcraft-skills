@@ -51,6 +51,18 @@ def build(check=False):
             root/'references/operation-contract.json': json.dumps(contract, ensure_ascii=False, indent=2)+'\n',
             root/'agents/openai.yaml': 'policy:\n  allow_implicit_invocation: '+str(entry['kind']=='router').lower()+'\n',
         }
+        if entry['kind']=='harness':
+            # 执行技能维护自己的宿主界面文案，引用本目录实际存在的命令契约。
+            contract['references'] = ['references/command-coverage.json', 'references/native-command-snapshot.json']
+            contract['examples'] = {}
+            contract['hostPolicy']['allowImplicitInvocation'] = True
+            files[root/'references/operation-contract.json'] = json.dumps(contract,ensure_ascii=False,indent=2)+'\n'
+            files[root/'agents/openai.yaml'] = (
+                'interface:\n  display_name: "vectorcraft-harness"\n'
+                '  short_description: "VectorCraft 内置执行 harness：统一安装、原生命令、工作流与桌面桥接通道"\n'
+                '  default_prompt: "使用 $vectorcraft-harness 作为所有 VectorCraft 技能的执行通道，经由本技能入口安装依赖、执行并核验。"\n'
+                'policy:\n  allow_implicit_invocation: true\n'
+            )
         for path, content in files.items():
             if check:
                 if not path.is_file() or path.read_text() != content:
