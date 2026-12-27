@@ -1,5 +1,9 @@
 # VectorCraft Skills
 
+## v0.1.0-dev.49
+
+Specific vector editing tasks can match specialized entry points. Invocation policies and operation contracts are generated together.
+
 ## v0.1.0-dev.48
 
 The skills include Chinese task examples, input checks, recovery steps and review criteria. Verify installation, tool availability and the requested output separately. The CLI and MCP runtime versions are unchanged.

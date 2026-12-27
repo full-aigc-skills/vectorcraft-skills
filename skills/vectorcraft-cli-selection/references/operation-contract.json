@@ -47,7 +47,7 @@
     }
   },
   "hostPolicy": {
-    "allowImplicitInvocation": false,
+    "allowImplicitInvocation": true,
     "scope": "支持agents/openai.yaml的宿主；其他宿主记录不适用，显式调用始终可用"
   }
 }

@@ -41,7 +41,7 @@ def build(check=False):
                 'revise': {'path':'examples/'+revise, 'format': 'craft-command-plan/v1' if revise in ('object-layout-revise.json','selection-brand-revise.json') else 'vectorcraft-workflow',
                            'requires': '来自当前创建回执的源工程摘要；完整命令示例中的 target.id 是待绑定模板：先从当前原生创建或检查回执取得真实 id，将对应引用替换为该整数后另存计划，再用 --input project=工程路径 执行；--input target=对象JSON仅登记文件路径和摘要，不解析对象字段，不能直接提供 target.id；不能把示例当作真实对象身份'},
             },
-            'hostPolicy': {'allowImplicitInvocation': entry['kind']=='router', 'scope':'支持agents/openai.yaml的宿主；其他宿主记录不适用，显式调用始终可用'},
+            'hostPolicy': {'allowImplicitInvocation': True, 'scope':'支持agents/openai.yaml的宿主；其他宿主记录不适用，显式调用始终可用'},
         }
         if entry['kind']=='setup':
             contract['sideEffects'] = ['仅检查／安装锁定运行时；不创建或编辑用户工程']
@@ -49,13 +49,12 @@ def build(check=False):
             contract['acceptance'] = ['安装来源、摘要、实际版本与复用检查；不声称创作完成']
         files = {
             root/'references/operation-contract.json': json.dumps(contract, ensure_ascii=False, indent=2)+'\n',
-            root/'agents/openai.yaml': 'policy:\n  allow_implicit_invocation: '+str(entry['kind']=='router').lower()+'\n',
+            root/'agents/openai.yaml': 'policy:\n  allow_implicit_invocation: true\n',
         }
         if entry['kind']=='harness':
             # 执行技能维护自己的宿主界面文案，引用本目录实际存在的命令契约。
             contract['references'] = ['references/command-coverage.json', 'references/native-command-snapshot.json']
             contract['examples'] = {}
-            contract['hostPolicy']['allowImplicitInvocation'] = True
             files[root/'references/operation-contract.json'] = json.dumps(contract,ensure_ascii=False,indent=2)+'\n'
             files[root/'agents/openai.yaml'] = (
                 'interface:\n  display_name: "vectorcraft-harness"\n'

@@ -36,5 +36,6 @@ class SkillContractTests(unittest.TestCase):
                         p = subprocess.run([sys.executable, '-I', '-B', str(script), 'check', str(skill/example['path']), '--input', 'project=source.vectorcraft', '--input', 'target=actual-object.json'], capture_output=True, text=True)
                         self.assertEqual(p.returncode, 0, p.stdout+p.stderr)
                 policy = (skill/'agents/openai.yaml').read_text()
-                self.assertIn('allow_implicit_invocation: '+str(entry['kind']=='router').lower(), policy)
+                self.assertIs(contract['hostPolicy']['allowImplicitInvocation'], True)
+                self.assertIn('allow_implicit_invocation: true', policy)
                 self.assertIn('references/operation-contract.json', (skill/'SKILL.md').read_text())
